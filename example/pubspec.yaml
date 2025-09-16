@@ -1,0 +1,24 @@
+name: cramer_windows_example
+description: Example app for the cramer_windows package.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cramer_windows:
+    path: ../
+  camera_platform_interface: ^2.0.0
+  camera_windows: ^0.2.0
+  async: ^2.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,22 @@
+name: cramer_windows
+description: A Flutter package for Windows camera functionality, specifically designed for member card photo capture.
+version: 0.1.0
+homepage: https://github.com/yourusername/cramer_windows
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera_platform_interface: ^2.0.0
+  async: ^2.8.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  # 这个包不是一个插件，而是一个普通的 Flutter 包
